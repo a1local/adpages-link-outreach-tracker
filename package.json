@@ -1,0 +1,19 @@
+{
+  "name": "@adpages/link-outreach-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local Google Sheets/CSV template pack for replacement-tool, resource-page, benchmark, and template backlink outreach.",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "smoke": "node scripts/check.mjs --smoke"
+  },
+  "keywords": [
+    "link-building",
+    "outreach",
+    "free-tools",
+    "resource-pages",
+    "templates"
+  ],
+  "license": "UNLICENSED"
+}

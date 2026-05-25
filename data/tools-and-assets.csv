@@ -1,0 +1,5 @@
+Asset ID,Asset Type,Name,URL,Primary Audience,Use Case,Status,Owner,Notes
+tool-landing-qa,Free Tool,AdPages Landing Page QA,TBD,Agencies and local businesses,Check paid-traffic page readiness,Draft,Bob,No-login checker should be first public link asset
+template-local-seo,Template,Local SEO Audit Spreadsheet,TBD,SEO agencies,Resource-page placement,Draft,Bob,Pair with local SEO checklist content
+report-2026-benchmark,Data Report,2026 Local Business Website Benchmark,TBD,SEO blogs and newsletters,Citation/link asset,Planned,Bob,Use aggregate audit data only
+badge-qa-score,Optional Badge,Website QA Score Badge,TBD,Website owners,Optional proof/report embed,Planned,Bob,No hidden backlinks or exact-match anchors

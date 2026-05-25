@@ -1,0 +1,3 @@
+Dead Tool,Old URL,Replacement Asset,Backlink Target Page,Why Replacement Is Better,Outreach Status,Owner,Notes
+Abandoned Schema Tool,https://old.example/schema,tool-landing-qa,https://example.com/resources,Modern LocalBusiness checks and no-login output,Research,Bob,Verify old URL is broken or abandoned before outreach
+Dead Click-To-Call Tester,https://old.example/call-test,tool-landing-qa,https://example.com/checklist,Checks phone links alongside CTA/form/schema basics,Research,Bob,Do not overstate compatibility
